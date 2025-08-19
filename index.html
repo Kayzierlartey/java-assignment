@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    
+</head>
+<body>
+    <script>
+//student report
+        let student = {
+            name :"Gelvin",
+            age: 18,
+            grade: "7",
+            subjects:['maths','english','physics','biology'],
+
+        }
+        console.log("student Name:",student.name);
+        console.log("subjects:",student.subjects);
+
+
+        //online store product
+        let product = {
+            name: "Digestive biscuits",
+            price:150,
+            stock:6,
+            category:"biscuits",
+        }
+        
+        
+        function purchase(quantity){
+            if(product.stock <= quantity){
+                product.stock -= quantity ;
+         console.log(`${quantity} ${product.name} units purchased.`);
+         console.log(`Remaining stock: ${product.stock}`);
+            } else{
+            console.log("Not enough stock to complete this purchase.");
+         }
+        
+         }
+        purchase(6);
+        purchase(7);
+
+        //car rental system
+let cars = [
+  { brand: "Toyota", model: "Camry", year: 2020, available: true },
+  { brand: "Honda", model: "Civic", year: 2019, available: true },
+  { brand: "Ford", model: "Mustang", year: 2021, available: true },
+  { brand: "Tesla", model: "Model 3", year: 2022, available: true }
+];
+
+// Function to rent a car by brand and model
+function rentCar(model) {
+  let car = cars.find(carsHome => carsHome.model === cars.model );
+  
+  if (car) {
+    car.available = false;
+    console.log(` ${cars.brand} ${cars.model}The car  has been rented.`);
+  } else {
+    console.log(`${cars.brand} ${cars.model} sorry car is not available for rent.`);
+  }  
+}
+
+rentCar("Camry");
+rentCar("Civic");
+rentCar("Patrol");
+rentCar("Corvette");
+
+    </script>
+</body>
+</html>
